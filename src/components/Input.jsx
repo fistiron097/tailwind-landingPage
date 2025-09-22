@@ -1,12 +1,18 @@
-
-export const Input = ({
-    disabled,
-    children ,
+const Input = ({
+    // propertes we have to apply
+    onChange,
     onClick,
-    type,
-    placeholder
+    type='text',
+    placeholder,
 }) =>{
-    return <span onClick={onClick} className={`rounded-2xl text-4xl  px-32 py-8  text-white cursor-pointer bg-blue-200}`} >
-        <input type={type} placeholder={placeholder} ></input>
-    </span>
+    return(
+        <input
+        type = {type}
+        placeholder= {placeholder}
+        onChange= {onChange}
+        className="h-15 w-100  rounded-xl"
+        >
+        </input>
+    )
 }
+export default Input;

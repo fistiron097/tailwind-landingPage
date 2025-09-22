@@ -7,10 +7,11 @@ export default {
   theme: {
     extend: {
       colors:{
+        customBlue: "#6ed0e0",
         blue:{
           200: "#8094ad",
           500: "#19406a",
-          700: "002b5b",
+          700: "#002b5b",
         },
         green:{
           400: "#36c6c0"
